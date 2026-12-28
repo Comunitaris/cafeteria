@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <title>Triple Expreso</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Hojas de estilo -->
+    <link rel="stylesheet" href="cafe.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.ico" />
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- header -->
+    <header class="header">
+      <img class="logo" src="/svg_images/logo_coffeeshop_dark.svg" alt="Logo" />
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li>
+            <a class="nav-link" href="#reservation"> Reservar una mesa </a>
+          </li>
+          <li>
+            <a class="nav-link" href="#contacts"> Contactos </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- rethink -->
+      <section class="coffee-section">
+        <div class="coffee-content">
+          <h2 class="coffee-subtitle">Café de especialidad</h2>
+          <h1 class="coffee-title">en Triple Peaks</h1>
+
+          <p class="coffee-description">
+            ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos café
+            para darte energía y motivar tu creatividad.
+          </p>
+        </div>
+      </section>
+      <!-- rethink -->
+
+      <img
+        class="header-image"
+        src="/svg_images/inside_coffee_shop.png"
+        alt="Interior de la cafetería"
+      />
+
+      <div class="header-hours">
+        <p class="info-text">Horario:</p>
+
+        <p class="info-text">
+          <span style="display: block">
+            Lunes a Viernes (de 10:00h a 19:00h)
+          </span>
+
+          <span style="display: block">
+            Sábados y Domingos (de 11:00h a 18:00h)
+          </span>
+        </p>
+      </div>
+
+      <div class="header-info">
+        <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main class="content">
+      <h1>Reservar una mesa</h1>
+
+      <form class="reservation-form" action="#" method="POST">
+        <!-- name -->
+        <div>
+          <label for="name" class="formulario_label">Nombre* </label>
+          <input
+            class="formulario_input"
+            type="text"
+            placeholder="Nombre"
+            id="name"
+            name="name"
+            required
+          />
+        </div>
+
+        <!-- comensales -->
+        <div>
+          <label for="comensales" class="formulario_label"
+            >Número de comensales*
+          </label>
+          <input
+            class="formulario_input"
+            type="number"
+            placeholder="Número de comensales"
+            id="seats"
+            name="seats"
+            required
+          />
+        </div>
+
+        <!-- date -->
+        <div>
+          <label for="date" class="formulario_label"> Fecha y hora* </label>
+          <input
+            class="formulario_input"
+            type="datetime-local"
+            placeholder="Fecha y hora"
+            id="datetime"
+            name="datetime"
+            required
+          />
+        </div>
+
+        <!-- email -->
+        <div>
+          <label for="email" class="formulario_label"
+            >Tu correo electrónico*
+          </label>
+          <input
+            class="formulario_input"
+            type="email"
+            placeholder="email@email.com"
+            id="email"
+            name="email"
+            required
+          />
+        </div>
+
+        <!-- button -->
+
+        <button type="submit" id="submit">Reservar una mesa</button>
+
+        <!-- checkbox -->
+        <div class="checkbox-container">
+          <input class="checkbox-input" type="checkbox" required />
+          <label class="checkbox-label">Acepto los términos de uso</label>
+        </div>
+      </form>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer_circle"></div>
+      <section class="social_section">
+        <div class="footer_logo">
+          <img
+            class="logo"
+            src="/svg_images/logo_coffeeshop_dark.svg"
+            alt="Logo"
+          />
+          <nav class="social_nav" aria-label="Redes sociales">
+            <h2 class="footer_h2">Redes sociales</h2>
+            <ul class="social_ul">
+              <!-- Facebook -->
+              <li>
+                <img src="/svg_images/facebook_white.svg" alt="Facebook" />
+                <a href="#" aria-label="Facebook">facebook</a>
+              </li>
+              <!-- Instagram -->
+              <li>
+                <img src="/svg_images/instagram_white.svg" alt="Instagram" />
+                <a href="#" aria-label="Instagram">instagram</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+      <p class="copyright">&copy; 2026 Pater Comunitaris</p>
+    </footer>
+  </body>
+</html>
